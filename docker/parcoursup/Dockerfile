@@ -3,7 +3,15 @@ FROM ubuntu:22.04
 RUN apt-get update && apt-get upgrade -y
 
 RUN apt-get install -y maven wget openjdk-17-jdk
-ENV JAVA_HOME=/usr/lib/jvm/java-17-openjdk-amd64/
+
+# Configuration de JAVA_HOME pour supporter multi-architecture
+RUN ARCH=$(dpkg --print-architecture) && \
+    update-java-alternatives --set java-1.17.0-openjdk-${ARCH} && \
+    echo "export JAVA_HOME=/usr/lib/jvm/java-17-openjdk-${ARCH}" >> /etc/profile.d/java.sh && \
+    ln -sf /usr/lib/jvm/java-17-openjdk-${ARCH} /usr/lib/jvm/java-17-openjdk
+
+ENV JAVA_HOME=/usr/lib/jvm/java-17-openjdk
+ENV PATH=$JAVA_HOME/bin:$PATH
 
 WORKDIR /algorithmes-de-parcoursup/
 
