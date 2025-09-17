@@ -16,6 +16,7 @@ sortie_*
 !docker/**/*.sh
 !db-setup/**/*.sh
 !test-exe/**/*.sh
+!decompress_csv.sh
 **/*.db
 *.json
 *.xml

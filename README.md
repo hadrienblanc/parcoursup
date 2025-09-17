@@ -47,6 +47,21 @@ Vérification des calculs:
 
 Ce dépôt intègre également le code d'outils permettant de tester les algorithmes en mode "bac à sable" ainsi qu'une suite de tests unitaires.
 
+### Fichiers de données CSV
+
+Pour respecter les limites de taille de GitHub, les fichiers CSV volumineux sont compressés avec gzip.
+
+Pour décompresser les fichiers CSV après avoir cloné le dépôt :
+```bash
+./decompress_csv.sh
+```
+
+Les fichiers CSV suivants sont fournis compressés :
+- `ml/ordre_appels.csv.gz` - Données d'ordre d'appel (105MB décompressé)
+- `ml/taux.csv.gz` - Données de taux (161KB décompressé)
+
+Note: Les fichiers CSV décompressés sont automatiquement ignorés par git.
+
 ### Paquets logiciels requis
 
 Les paquets logiciels suivants sont requis pour la compilation du projet et la mise en oeuvre du bac à sable et de la suite de tests :
