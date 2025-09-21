@@ -67,8 +67,8 @@ public class Voeu implements Serializable {
     /* la position du voeu dans la liste de voeux hiérarchisés du candidat (0 = pas de hiérarchisation, 1 = voeu préféré). Calculé en SQL par NVL(A_VOE.a_ve_ord,0). */
     private final int rangPreferencesCandidat;
 
-    /* le voeu doit-il être ignoré dans le calcul des rangs sur liste d'atte,te (par exemple dan sle cas d'une annulation de démission demandée par le candidat,
-    ou en cas de modif de classemnt erronné) */
+    /* le voeu doit-il être ignoré dans le calcul des rangs sur liste d'attente (par exemple dans le cas d'une annulation de démission demandée par le candidat,
+    ou en cas de modif de classement erronné) */
     public final boolean ignorerDansLeCalculRangsListesAttente;
 
     /* le voeu doit-il être ignoré dans le calcul des barres internats affichées aux candidats en attente, par exemple

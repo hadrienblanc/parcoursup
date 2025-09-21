@@ -9,7 +9,7 @@ import static org.junit.Assert.assertTrue;
 
 import org.junit.Test;
 
-public class TestAlgoPropositions { // A terme, il faudra peut-être inclure les codes et les tests de
+public class TestAlgoPropositions { // À terme, il faudra peut-être inclure les codes et les tests de
                                     // verificationAlgoPropositions
 
     @Test

@@ -18,7 +18,7 @@ public class TestDemoOrdreAppel {
 
     @Test(expected = Test.None.class /* no exception expected */)
     public void reproduction_de_la_demo_dExemple() throws Exception{
-        // Code recopié de DemoOrdreAppel. A terme il faudra enlever la classe DemoOrdreAppel.
+        // Code recopié de DemoOrdreAppel. À terme il faudra enlever la classe DemoOrdreAppel.
         final ExempleA1 exempleA1 = new ExempleA1();
         exempleA1.execute(true);
 

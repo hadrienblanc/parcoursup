@@ -26,7 +26,7 @@ import java.util.logging.Level;
 import java.util.logging.Logger;
 
 /**
- * Cette classe contient l'implémentation de la démission automatique des voeux archivés en GDD.
+ * Cette classe contient l'implémentation de la démission automatique des vœux archivés en GDD.
  * Cela s'applique aux candidats qui n'ont pas activé leur répondeur automatique.
  * <p>
  * Si un candidat qui n'a pas activé son répondeur automatique
@@ -36,7 +36,7 @@ import java.util.logging.Logger;
  * en attente et de rang strictement supérieurs dans l'ordre de préférence du candidat,
  * ainsi que des propositions auxquelles il n'a pas encore donné de réponse.
  * <p>
- * Voir le document de proésenations des algorithmes pour plus de détails.
+ * Voir le document de présentations des algorithmes pour plus de détails.
  */
 public class DemissionAutoVoeuxOrdonnes {
 
@@ -44,7 +44,7 @@ public class DemissionAutoVoeuxOrdonnes {
     private static final Logger LOGGER = Logger.getLogger(DemissionAutoVoeuxOrdonnes.class.getSimpleName());
 
     /**
-     * Applique la démission auto des voeux ordonnés.
+     * Applique la démission auto des vœux ordonnés.
      *
      * @param statuts                           les statuts des voeux
      * @param rangMeilleurePropositionDuJour    les rangs minimaux des propositions du jour, par candidat
